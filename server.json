@@ -1,18 +1,18 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.signbee/mcp",
+  "name": "ee.signb/mcp",
   "description": "Document signing for AI agents; markdown/PDF in, SHA-256 certified signed PDF out; stdio MCP",
   "repository": {
     "url": "https://github.com/signbee/mcp",
     "source": "github",
     "id": "1180736294"
   },
-  "version": "1.0.1",
+  "version": "1.0.2",
   "packages": [
     {
       "registryType": "npm",
       "identifier": "signbee-mcp",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "transport": {
         "type": "stdio"
       },

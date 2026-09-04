@@ -1,6 +1,6 @@
 {
   "name": "signbee-mcp",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "MCP server for Signbee — document signing for AI agents",
   "type": "module",
   "bin": {
@@ -36,5 +36,5 @@
     "typescript": "^5.8.0",
     "@types/node": "^22.0.0"
   },
-  "mcpName": "io.github.signbee/mcp"
+  "mcpName": "ee.signb/mcp"
 }
