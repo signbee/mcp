@@ -1,6 +1,6 @@
 {
   "name": "signbee-mcp",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "MCP server for Signbee — document signing for AI agents",
   "type": "module",
   "bin": {
@@ -26,7 +26,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/talentseek/signbee-mcp.git"
+    "url": "https://github.com/signbee/mcp.git"
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.12.0",
@@ -35,5 +35,6 @@
   "devDependencies": {
     "typescript": "^5.8.0",
     "@types/node": "^22.0.0"
-  }
+  },
+  "mcpName": "io.github.signbee/mcp"
 }
