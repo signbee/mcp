@@ -1,5 +1,7 @@
 # Signbee MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-signbee-mcp-3c48e035/badge.svg)](https://www.tensorblock.co/mcp/servers/github-signbee-mcp-3c48e035)
+
 Document signing for AI agents — as an MCP tool.
 
 Send, sign, and verify documents with a single tool call. Works with Claude, Cursor, Windsurf, and any MCP-compatible client.
